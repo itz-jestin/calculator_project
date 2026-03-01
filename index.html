@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainbox">
+        <div class="calbox">
+            <input id="display" readonly>
+                
+            <div class="button-main">
+                <button class="buttons" onclick="getoperand('7')">7</button>
+                <button class="buttons" onclick="getoperand('8')">8</button>
+                <button class="buttons" onclick="getoperand('9')">9</button>
+                <button class="buttons" onclick="getoperand('%')">%</button>
+                <button class="buttons del" onclick="delelement('')">DEL</button>
+                <button class="buttons" onclick="getoperand('4')">4</button>
+                <button class="buttons" onclick="getoperand('5')">5</button>
+                <button class="buttons" onclick="getoperand('6')">6</button>
+                <button class="buttons" onclick="getoperand('+')">+</button>
+                <button class="buttons" onclick="getoperand('/')">/</button>
+                <div class="bottom-box">
+                    <div class="box1">
+                        <button class="buttons b" onclick="getoperand('1')">1</button>
+                        <button class="buttons b" onclick="getoperand('2')">2</button>
+                        <button class="buttons b" onclick="getoperand('3')">3</button>
+                        <button class="buttons b" onclick="getoperand('*')">x</button>
+                        <button class="buttons b" onclick="getoperand('0')">0</button>
+                        <button class="buttons b" onclick="clearScreen(clear)">CLEAR</button>
+                        <button class="buttons b" onclick="getoperand('.')">.</button>
+                        <button class="buttons b" onclick="getoperand('-')">-</button>
+                    </div>    
+                    <div class="equal-button-box">
+                        <button class="equalbutton" onclick="equal()">=</button>
+                    </div>
+
+                </div>
+                <div class="darkbox"></div>
+                
+            </div>
+        </div>
+    </div> 
+    <script src="script.js"></script>
+     
+</body>
+
+</html>
